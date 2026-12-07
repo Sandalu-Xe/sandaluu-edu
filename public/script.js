@@ -38,7 +38,7 @@ function tick() {
     interval = null;
     start.textContent = 'Start again';
     status.textContent = 'Session complete. Take a short break!';
-    document.title = 'Session complete | Sandaluu';
+    document.title = 'Session complete | Thushan Ekanayaka';
   }
 }
 start.addEventListener('click', () => {
@@ -63,7 +63,7 @@ document.querySelector('#reset').addEventListener('click', () => {
   remaining = 25 * 60;
   start.textContent = 'Start';
   status.textContent = 'Ready when you are.';
-  document.title = 'Sandaluu | Education & Projects';
+  document.title = 'Thushan Ekanayaka | Education & Projects';
   renderTime();
 });
 document.querySelector('#year').textContent = new Date().getFullYear();

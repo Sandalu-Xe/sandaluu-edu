@@ -1,4 +1,4 @@
-# Sandaluu Education
+# Thushan Ekanayaka — Education
 
 A responsive, single-page education website for `edu.sandaluu.com`. Plain HTML, CSS, and JavaScript; no build step. Includes sample notes, topic filters, search, and a 25-minute focus timer.
 
@@ -16,4 +16,6 @@ For automatic deployments, connect this repository through Cloudflare Workers & 
 
 ## Edit content
 
-Edit `public/index.html` for biography, links, notes, and resources; `public/style.css` for appearance; and `public/script.js` for filtering and the timer. The monogram can be replaced with a personal photo later. All example material is marked as sample content.
+Edit `public/index.html` for biography, links, notes, and resources; `public/style.css` for appearance; and `public/script.js` for filtering and the timer. The profile photo and social links belong to Thushan Ekanayaka. All example material is marked as sample content.
+
+Social icons are from Bootstrap Icons (MIT license); see `public/icons/LICENSE.txt`.
