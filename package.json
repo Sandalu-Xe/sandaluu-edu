@@ -1,0 +1,11 @@
+{
+  "name": "sandaluu-edu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small, open education hub for Sandaluu.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": { "wrangler": "4.171.0" }
+}

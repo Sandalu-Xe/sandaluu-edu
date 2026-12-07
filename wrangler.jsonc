@@ -1,0 +1,7 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sandaluu-edu",
+  "compatibility_date": "2026-12-07",
+  "assets": { "directory": "./public" },
+  "routes": [{ "pattern": "edu.sandaluu.com", "custom_domain": true }]
+}

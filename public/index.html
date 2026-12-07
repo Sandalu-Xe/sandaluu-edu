@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sandaluu | Education & Projects</title>
+  <meta name="description" content="Sandaluu's collection of learning notes, small projects, and education resources.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#notes">Skip to learning notes</a>
+<main>
+  <header class="intro">
+    <div>
+      <h1>Sandaluu</h1>
+      <p class="subtitle">Education · Projects · Learning in public</p>
+      <p>Welcome to my learning space. This is where I collect educational notes, useful resources, and small projects, with a focus on understanding ideas by building things.</p>
+      <p>Explore the <a href="#notes">learning notes</a> for short explanations, browse the <a href="#projects">projects</a> for things to try, or visit the <a href="#resources">resources</a> for places to keep learning.</p>
+      <nav aria-label="Main navigation"><a href="#notes">Notes</a><span aria-hidden="true">|</span><a href="#projects">Projects</a><span aria-hidden="true">|</span><a href="#resources">Resources</a><span aria-hidden="true">|</span><a href="https://github.com/Sandalu-Xe">GitHub</a></nav>
+    </div>
+    <div class="portrait" role="img" aria-label="Sandaluu monogram"><span>S.</span><small>Always learning.</small></div>
+  </header>
+
+  <section aria-labelledby="news-title" class="news">
+    <h2 id="news-title">Updates</h2>
+    <div class="update"><time datetime="2026-12-07">Dec 2026</time><p>A first version of this education space, with sample notes and projects.</p></div>
+    <div class="update"><span class="date">Start here</span><p>New to the site? Try <a href="#notes">How the web works</a> and the study timer below.</p></div>
+    <details><summary>About this sample</summary><p>This is a starter website. The learning notes and timer are working examples; they are not a list of qualifications, publications, or completed coursework. More personal content can be added as the collection grows.</p></details>
+  </section>
+
+  <section id="notes" aria-labelledby="notes-title">
+    <h2 id="notes-title">Learning notes</h2>
+    <p class="section-intro">Short explanations, practical examples, and a place to start.</p>
+    <div class="tools"><div class="filters" role="group" aria-label="Filter learning notes"><button type="button" class="active" aria-pressed="true" data-filter="all">All</button><button type="button" aria-pressed="false" data-filter="web">Web development</button><button type="button" aria-pressed="false" data-filter="programming">Programming</button><button type="button" aria-pressed="false" data-filter="study">Study skills</button></div><label class="search"><span class="sr-only">Search learning notes</span><input type="search" id="search" placeholder="Search notes…"></label></div>
+    <p id="result-count" class="sr-only" aria-live="polite"></p>
+    <div id="note-list">
+      <article class="note" data-category="web">
+        <div class="thumbnail web" aria-hidden="true"><span>&lt;html&gt;</span><span class="code-line"></span><span class="code-line short"></span><span>&lt;/html&gt;</span></div>
+        <div><h3>How the web works</h3><p class="meta">Web development · Beginner · Sample note</p><p>From typing a domain name to seeing a page: a quick introduction to DNS, hosting, and your browser.</p><details><summary>Read note</summary><div class="note-body"><p><strong>1. Find the address.</strong> DNS translates a domain name into information that helps your browser reach the hosting service.</p><p><strong>2. Request the page.</strong> Your browser connects using HTTPS and requests the page from the server.</p><p><strong>3. Display the result.</strong> HTML provides structure, CSS controls appearance, and JavaScript adds interaction.</p><p>A domain is the address; hosting is where the website's files are served. They work together, but are separate services.</p></div></details></div>
+      </article>
+      <article class="note" data-category="programming">
+        <div class="thumbnail programming" aria-hidden="true"><span class="curly">{ }</span><span>think · code · repeat</span></div>
+        <div><h3>Breaking a problem into smaller steps</h3><p class="meta">Programming · Beginner · Sample note</p><p>A simple way to turn a big task into inputs, small operations, and a clear result.</p><details><summary>Read note</summary><div class="note-body"><p>Suppose you want the average of a list of marks. First identify the input: a list of numbers. Then split the work into adding the numbers, counting them, and dividing the total by the count.</p><pre><code>const marks = [70, 80, 90];
+const total = marks.reduce((sum, mark) => sum + mark, 0);
+const average = marks.length ? total / marks.length : null;
+// Result: 80. An empty list returns null.</code></pre><p>Check a normal example, a single value, and an empty input. Thinking about these cases before coding makes the solution clearer.</p></div></details></div>
+      </article>
+      <article class="note" data-category="study">
+        <div class="thumbnail study" aria-hidden="true"><span class="recall">Learn.<br>Recall.<br>Repeat.</span></div>
+        <div><h3>A small routine for focused learning</h3><p class="meta">Study skills · Getting started · Sample note</p><p>Choose one topic, study for a short session, and explain the idea in your own words.</p><details><summary>Read note</summary><div class="note-body"><p>Pick one question you want to answer. Spend a focused session reading or practising, then close your notes and write down what you remember.</p><p>Compare your explanation with the source. Mark anything you missed and revisit it in a later session. Adjust session length to suit the task and your energy.</p><p>Try the timer in the projects section to give your next session a clear beginning and end.</p></div></details></div>
+      </article>
+    </div>
+    <p id="empty" hidden>No matching notes. Try another topic or search term.</p>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title">Projects</h2>
+    <p class="section-intro">Small things to make learning practical.</p>
+    <div class="project"><div><h3>A little focus timer</h3><p>One task, one session. Set aside 25 minutes for your next learning goal. Keep this page open for the completion notice.</p><p class="meta">Working demo · Runs in your browser</p></div><div class="timer"><output id="timer" aria-label="Time remaining">25:00</output><div><button id="start" type="button">Start</button><button id="reset" type="button">Reset</button></div><p id="timer-status" aria-live="polite">Ready when you are.</p></div></div>
+    <div class="project site-project"><div><h3>This education website</h3><p>A single-page home for notes and projects, built with HTML, CSS, and JavaScript. Designed to stay simple and easy to update.</p><a href="https://github.com/Sandalu-Xe/sandaluu-edu">Source code</a></div><span class="tag">Open source</span></div>
+  </section>
+
+  <section id="resources" aria-labelledby="resources-title">
+    <h2 id="resources-title">Learning resources</h2>
+    <p class="section-intro">A few starting points for independent learning.</p>
+    <ul class="resources"><li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development">MDN Web Docs</a><span>Learn the building blocks of the web.</span></li><li><a href="https://www.freecodecamp.org/learn/">freeCodeCamp</a><span>Practise programming through guided exercises.</span></li><li><a href="https://www.khanacademy.org/">Khan Academy</a><span>Explore maths, science, and more.</span></li><li><a href="https://ocw.mit.edu/">MIT OpenCourseWare</a><span>Browse freely available university course materials.</span></li></ul>
+  </section>
+  <footer><span>© <span id="year">2026</span> Sandaluu</span><span>Made for learning. <a href="#">Back to top</a></span></footer>
+</main>
+</body>
+</html>
