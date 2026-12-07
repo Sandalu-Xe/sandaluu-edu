@@ -19,3 +19,5 @@ For automatic deployments, connect this repository through Cloudflare Workers & 
 Edit `public/index.html` for biography, links, notes, and resources; `public/style.css` for appearance; and `public/script.js` for filtering and the timer. The profile photo and social links belong to Thushan Ekanayaka. All example material is marked as sample content.
 
 Social icons are from Bootstrap Icons (MIT license); see `public/icons/LICENSE.txt`.
+
+The Chess.com brand icon is from Simple Icons (CC0). Profile links open in a new tab.
