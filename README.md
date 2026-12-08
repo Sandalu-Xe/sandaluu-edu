@@ -1,4 +1,4 @@
-# Thushan Ekanayaka — Education
+# Tushan Ekanayaka — Education
 
 A responsive, single-page education website for `edu.sandaluu.com`. Plain HTML, CSS, and JavaScript; no build step. Includes sample notes, topic filters, search, and a 25-minute focus timer.
 
@@ -16,8 +16,10 @@ For automatic deployments, connect this repository through Cloudflare Workers & 
 
 ## Edit content
 
-Edit `public/index.html` for biography, links, notes, and resources; `public/style.css` for appearance; and `public/script.js` for filtering and the timer. The profile photo and social links belong to Thushan Ekanayaka. All example material is marked as sample content.
+Edit `public/index.html` for biography, links, notes, and resources; `public/style.css` for appearance; and `public/script.js` for filtering and the timer. The profile photo and social links belong to Tushan Ekanayaka. All example material is marked as sample content.
 
 Social icons are from Bootstrap Icons (MIT license); see `public/icons/LICENSE.txt`.
 
 The Chess.com brand icon is from Simple Icons (CC0). Profile links open in a new tab.
+
+Profile content follows the supplied CV. The IEEE image is workshop-series coverage, displayed alongside the supplied certification details.
