@@ -67,3 +67,57 @@ document.querySelector('#reset').addEventListener('click', () => {
   renderTime();
 });
 document.querySelector('#year').textContent = new Date().getFullYear();
+
+// Animate native details while keeping their keyboard and no-JavaScript behaviour.
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+document.querySelectorAll('.section-dropdown').forEach(details => {
+  const summary = details.querySelector('summary');
+  const content = details.querySelector('.section-dropdown-content');
+  let expanded = details.open;
+  let animation = null;
+
+  function setExpanded(next) {
+    const startHeight = details.getBoundingClientRect().height;
+    if (animation) {
+      animation.cancel();
+      animation = null;
+    }
+    expanded = next;
+    summary.setAttribute('aria-expanded', String(next));
+    if (reducedMotion.matches || typeof details.animate !== 'function') {
+      details.open = next;
+      details.style.overflow = '';
+      return;
+    }
+    details.open = true;
+    const border = parseFloat(getComputedStyle(details).borderBottomWidth) || 0;
+    const endHeight = summary.getBoundingClientRect().height + border +
+      (next ? content.getBoundingClientRect().height : 0);
+    details.style.overflow = 'hidden';
+    animation = details.animate(
+      [{ height: `${startHeight}px` }, { height: `${endHeight}px` }],
+      { duration: 340, easing: 'ease-in-out' }
+    );
+    animation.onfinish = () => {
+      details.open = expanded;
+      details.style.overflow = '';
+      animation = null;
+    };
+  }
+
+  summary.setAttribute('aria-expanded', String(expanded));
+  summary.addEventListener('click', event => {
+    event.preventDefault();
+    setExpanded(!expanded);
+  });
+
+  // Header links open their destination before the browser scrolls to it.
+  document.querySelectorAll(`a[href="#${details.parentElement.id}"]`).forEach(link => {
+    link.addEventListener('click', () => setExpanded(true));
+  });
+  if (window.location.hash === `#${details.parentElement.id}`) {
+    details.open = true;
+    expanded = true;
+    summary.setAttribute('aria-expanded', 'true');
+  }
+});
